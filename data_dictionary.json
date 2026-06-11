@@ -1,0 +1,13 @@
+{
+  "domain": "Retail Banking \u2014 Customer & Transactions",
+  "generated": "2026-06-11",
+  "sources": {
+    "customers_raw.csv": "CRM system (customer master data)",
+    "transactions_raw.csv": "Core banking system (transaction records)"
+  },
+  "data_lineage": {
+    "transactions.customer_id": "FK -> customers.customer_id (master)",
+    "note": "Orphan transactions indicate a broken lineage link requiring remediation"
+  },
+  "overall_score": 96.36
+}

@@ -1,0 +1,11 @@
+dataset,column,dimension,rule,records_checked,records_failed,quality_score_pct
+customers,email,Completeness,Email must not be null,2040,115,94.36
+customers,kyc_status,Completeness,KYC status must not be null,2040,0,100.0
+customers,email,Validity,Email must match standard format,1925,63,96.73
+customers,date_of_birth,Validity,Date of birth must be in the past,2040,53,97.4
+customers,iban,Validity,IBAN must meet minimum length,2040,0,100.0
+customers,customer_id,Uniqueness,Customer ID must be unique,2040,40,98.04
+transactions,channel,Completeness,Channel must not be null,5999,1182,80.3
+transactions,amount,Validity,Transaction amount must be positive,5999,58,99.03
+transactions,customer_id,Integrity (Lineage),Every transaction must link to a valid customer,5999,133,97.78
+transactions,currency,Consistency,Currency must be in approved list,5999,0,100.0

@@ -1,0 +1,6 @@
+dimension,avg_score,total_failed
+Completeness,91.55,1297
+Consistency,100.0,0
+Integrity (Lineage),97.78,133
+Uniqueness,98.04,40
+Validity,98.29,174
